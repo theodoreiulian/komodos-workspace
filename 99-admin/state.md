@@ -3,7 +3,46 @@
 Read this at the start of every session and update it at the end. It is the
 handoff between sessions.
 
-**Last updated:** 2026-11-04 (IPS submitted and confirmed; archival PDF generated; portfolio alignment remains)
+**Last updated:** 2026-12-02 (Final Report research and strategy recommendation ready)
+
+## 2 Dec: research complete and drafting approval pending
+
+- The Team Leader has the school letter from Mr Vachon. H4 is complete for
+  collection. The Final Report and the separate school file are due Friday
+  4 December at 23:00 in France.
+- Recovered the Final Report instructions, working plan, holdings evidence
+  and reconciliation from the November worktree. The user's attached handout
+  matches the archived copy byte for byte.
+- Completed the repository audit and four Antigravity research assignments
+  through Orca. Independent reviews challenged fund dependence, price inputs,
+  gift timing and range communication. The revised recommendation and reviews
+  are in `01-research/final-report-2026-12-02/` and the 2 December team brief.
+- Use direct Treasuries to cover Laura's bills from the two deposits. In the
+  dated base scenario the reserve is about $436,016 in early 2033 and the
+  verified 2028 surplus is about $120,660. The example 2031 sponsor range
+  is $102,878–$112,000 at a $137,308 Gift balance. Retain the frozen 40/60
+  and 75% rules. Record the eight simulator positions and the 0% stock
+  gap on original capital. VT and SGOV appeared in the post-window research
+  catalog and are prospective examples.
+- Next: draft on the Team Leader's green light, verify first-hand examples and
+  exact roster fields for the reflection/title page, then review and export
+  the report. School letter is in hand, with separate submission pending.
+
+## 2 Dec: remaining submission deadlines
+
+- The Final Report and the separate school documentation are both due **Friday
+  4 December 2026 at 5 p.m. ET / 23:00 in France**, per
+  `00-competition/week-5-email-2026-10.md`. The internal submission target in
+  the 18 November working plan is Thursday 3 December.
+- The `copenhagen/final-report-clarification` worktree contains the requirements
+  handout, the working plan and the final holdings check. The report folder in
+  that worktree contains the plan. No completed report or submission receipt
+  was found in the worktrees checked. The Team Leader has since confirmed
+  receipt of the school letter.
+- Next for report work: bring the 18 November handout, working plan and holdings
+  check into the active worktree, finish the analysis and draft using the
+  submitted strategy, then review and package the report for the Team Leader.
+- Waiting on the humans for first-hand team reflections.
 
 ## 4 Nov: archival IPS PDF generated
 - `output/pdf/Komodos_Investment_Policy_Statement.pdf`: three pages, official
@@ -229,7 +268,7 @@ Deadlines are 5:00 p.m. ET = 11:00 p.m. in France. Aim to finish 24 hours early.
 | 9 Nov | Final Report requirements published — read them the same day | — |
 | 4 Dec | **Final Report + school letter due** | — |
 
-## Next three things I will do
+## Historical priorities before the trading window closed
 
 1. **Live implementation reconciliation:** staged operating scenario now exists;
    verify current WInS holdings/cash and simulator mapping, choose the operating
@@ -254,7 +293,7 @@ hiked to 3.75–4.00% on 16–17 Sep; the snapshot is stale).
 
 | # | What | Who | Needed by |
 |---|---|---|---|
-| H4 | School letter — see `06-team/punchlist.md` P1. **Must now list five students, including Marc** | Team Leader | ask 30 Sep — **Wharton (Week 5): start now**; due 4 Dec |
+| H4 | School letter received from Mr Vachon, confirmed by the Team Leader on 2 Dec. Submit separately with the Final Report. | Team Leader | due 4 Dec |
 | H8 | ✅ Resolved 4 Nov: Team Leader confirms newly distributed handout is the archived IPS requirements PDF; no replacement awaited | Team Leader | Done |
 | H7 | P9: Marc works through `06-team/onboarding-marc.md` | Marc + one teammate | Sun 11 Oct |
 | H5 | Session tasks P2, P5 (30 Sep); review Trading Note drafts P3 (Fri 12:00); enter trades after 15:30 Fri | Team | see punchlist |

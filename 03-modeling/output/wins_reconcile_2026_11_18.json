@@ -1,0 +1,55 @@
+{
+  "observation_date": "2026-11-18",
+  "account": "Komodos-10427064",
+  "history_view": "All; 08/18/2026 through 11/18/2026",
+  "sources": [
+    ".context/wins-audit-2026-11-18/dashboard.txt",
+    ".context/wins-audit-2026-11-18/transaction-history.txt",
+    ".context/wins-audit-2026-11-18/open-positions.txt"
+  ],
+  "transaction_rows": 14,
+  "transaction_type_counts": {
+    "CouponPayment": 3,
+    "Dividends": 3,
+    "Market - Buy": 5,
+    "Limit - Buy": 3
+  },
+  "trade_count": 8,
+  "trade_dates": [
+    "2026-10-21"
+  ],
+  "trades_after_2026_10_21": 0,
+  "holdings_count": 8,
+  "holdings_quantities_match_trades": true,
+  "holdings_asset_types": {
+    "Treasury ETF": 3,
+    "US Treasury bond": 5
+  },
+  "original_simulator_capital_usd": "300000.00",
+  "purchase_amounts_before_commissions_usd": "214093.21",
+  "commissions_usd": "125.00",
+  "cash_after_oct21_buys_reconstructed_usd": "85781.79",
+  "income_through_nov6_displayed_usd": "257.42",
+  "nov6_cash_reconstructed_usd": "86039.21",
+  "post_nov6_income_sum_of_cent_amounts_usd": "1873.76",
+  "post_nov6_income_sum_of_precise_coupon_fields_usd": "1873.75000",
+  "cash_using_cent_amount_rows_usd": "87912.97",
+  "cash_using_precise_coupon_fields_usd": "87912.96",
+  "nov18_cash_observed_usd": "87912.96",
+  "rounded_row_cash_minus_observed_cash_usd": "0.01",
+  "sum_of_individual_position_market_values_observed_usd": "216953.07",
+  "positions_plus_observed_cash_usd": "304866.03",
+  "portfolio_value_header_observed_usd": "305370.05",
+  "positions_plus_cash_minus_header_usd": "-504.02",
+  "total_market_value_long_ui_usd": "219330.84",
+  "long_total_minus_sum_of_individual_positions_usd": "2377.77",
+  "limitations": [
+    "Nov6 cash is reconstructed from the observed full history, not independently observed in a Nov6 statement.",
+    "Displayed dividend amounts are used as posted; price-times-quantity need not equal those amounts after display rounding.",
+    "Rounded coupon amounts create a one-cent cash difference; retaining displayed five-decimal coupon fields reconciles the observed current cash, without proving internal ledger precision.",
+    "Market-value displays do not reconcile; no explanation such as frozen totals, accrued interest or asynchronous pricing is assumed.",
+    "No original-$300,000 normalized allocation table or commission policy has been selected.",
+    "The UI Equities category contains three Treasury ETFs, not a global-stock investment; quantities alone do not prove operating coverage."
+  ],
+  "decision_implication": "Use the eight Oct21 purchases as implemented holdings; evaluate the unimplemented global-stock target honestly. Keep postfreeze income and simulator market gains out of client projection starting capital. No new strategy or trade is supported by this accounting audit."
+}

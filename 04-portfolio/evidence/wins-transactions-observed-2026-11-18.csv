@@ -1,0 +1,15 @@
+observed_date,timestamp_ui,transaction_type,security_type_ui,identifier,name_ui,quantity,price_paid_ui,commission_signed_usd,amount_signed_usd,currency_exchange_ui,comment_ui,source_capture
+2026-11-18,11/16/2026 18:18,CouponPayment,Bonds,B-T-4.375-15112039,T-BOND 4.375% 1...,1,678.12500,0,678.13,USD / 1.00000,Coupon Payment ...,.context/wins-audit-2026-11-18/transaction-history.txt
+2026-11-18,11/15/2026 18:21,CouponPayment,Bonds,B-T-4.250-15112040,T-BOND 4.25% 15...,1,680.00000,0,680.00,USD / 1.00000,Coupon Payment ...,.context/wins-audit-2026-11-18/transaction-history.txt
+2026-11-18,11/15/2026 18:18,CouponPayment,Bonds,B-T-3.125-15112041,T-BOND 3.125% 1...,1,515.62500,0,515.63,USD / 1.00000,Coupon Payment ...,.context/wins-audit-2026-11-18/transaction-history.txt
+2026-11-18,11/02/2026 00:00,Dividends,Equities,IBTP,iShares Trust -...,735,0.08160,0,59.97,USD / 1.00000,Dividends,.context/wins-audit-2026-11-18/transaction-history.txt
+2026-11-18,11/02/2026 00:00,Dividends,Equities,IBTO,iShares Trust -...,744,0.08528,0,63.45,USD / 1.00000,Dividends,.context/wins-audit-2026-11-18/transaction-history.txt
+2026-11-18,11/02/2026 00:00,Dividends,Equities,IBTQ,iShares Trust -...,1583,0.08465,0,134.00,USD / 1.00000,Dividends,.context/wins-audit-2026-11-18/transaction-history.txt
+2026-11-18,10/21/2026 12:44,Market - Buy,Bonds,B-T-3.125-15112041,T-BOND 3.125% 1...,33,766.01388,-10,-25722.04,USD / 1.00000,Settlement,.context/wins-audit-2026-11-18/transaction-history.txt
+2026-11-18,10/21/2026 12:44,Market - Buy,Bonds,B-T-4.250-15112040,T-BOND 4.25% 15...,32,894.57524,-10,-29211.39,USD / 1.00000,Settlement,.context/wins-audit-2026-11-18/transaction-history.txt
+2026-11-18,10/21/2026 12:43,Market - Buy,Bonds,B-T-4.375-15112039,T-BOND 4.375% 1...,31,916.21185,-10,-28982.22,USD / 1.00000,Settlement,.context/wins-audit-2026-11-18/transaction-history.txt
+2026-11-18,10/21/2026 12:43,Market - Buy,Bonds,B-T-4.500-15052038,T-BOND 4.500% 1...,30,945.82310,-10,-28615.10,USD / 1.00000,Settlement,.context/wins-audit-2026-11-18/transaction-history.txt
+2026-11-18,10/21/2026 12:42,Market - Buy,Bonds,B-T-4.750-15022037,T-BOND 4.75% 15...,29,974.25903,-10,-28498.82,USD / 1.00000,Settlement,.context/wins-audit-2026-11-18/transaction-history.txt
+2026-11-18,10/21/2026 09:47,Limit - Buy,Equities,IBTQ,iShares Trust -...,1583,23.95000,-25,-37912.85,USD / 1.00000,n/a,.context/wins-audit-2026-11-18/transaction-history.txt
+2026-11-18,10/21/2026 09:45,Limit - Buy,Equities,IBTP,iShares Trust -...,735,24.33000,-25,-17882.55,USD / 1.00000,n/a,.context/wins-audit-2026-11-18/transaction-history.txt
+2026-11-18,10/21/2026 09:44,Limit - Buy,Equities,IBTO,iShares Trust -...,744,23.21000,-25,-17268.24,USD / 1.00000,n/a,.context/wins-audit-2026-11-18/transaction-history.txt

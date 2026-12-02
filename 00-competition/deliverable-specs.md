@@ -11,7 +11,7 @@ not be considered for semifinal selection."*
 Required fields:
 - Full name, **unique email**, birthday (M/D/Y), anticipated graduation year —
   for **every student**
-- Official team name (**The Komodos**) — must match what we use on the IPS title page
+- Official team name (**Komodos**, verified on the roster platform 4 Nov) — must match deliverable title pages
 - School country, school city (school state for US schools only)
 - Official school website URL
 
@@ -21,7 +21,7 @@ approves. Team size must stay within 4–6. (Exact wording:
 `competition-brief.md` §3.)
 
 *Status: submitted 29 Sep with four members; re-submitted 7 Oct with five
-(Marc added), inside the editing window. Team Leader confirmed on the platform, 7 Oct. Still to match before the IPS: the exact team name in the roster form (Wharton's email says "Team Komodos").*
+(Marc added), inside the editing window. Team Leader confirmed on the platform, 7 Oct. Exact official team name verified as **Komodos** on 4 Nov; use the verified roster, not the email greeting.*
 
 ---
 
@@ -145,37 +145,138 @@ freezes.** We may not revise the strategy in the Final Report.
 
 ## 4. Final Report + School Documentation — due 4 Dec 2026, 5:00 p.m. ET
 
-⚠️ Detailed requirements are **published on Mon 9 November, 9:00 a.m. ET (15:00 in France)** — five days after the
-IPS is frozen and 25 days before the deadline. Plan for a tight, intense build.
+**Requirements received and archived 18 Nov:**
+`source-documents/2026_WGY_Final Report-FINAL.pdf` (five pages), provided by the
+Team Leader. This section records that handout. The deadline above is recorded
+in the existing competition materials; the handout refers to the stated
+deadline but does not itself print a date/time. France: **23:00 on 4 Dec**.
+Working plan and evidence audit:
+`../05-deliverables/03-final-report/working-plan.md`.
 
-Known scope: evaluate how we implemented the IPS strategy, and present analysis
-and recommendations for
-- the **operating commitment** (reserve size, initial composition, how the
-  composition should change as payments approach and are made, our definition of
-  "a high degree of funding certainty," how we evaluated it, and the assumptions
-  behind it),
-- the **facility contribution** (how much Laura can responsibly give, and why),
-- **financial flexibility** (how much she should preserve),
-- **communication with co-sponsors** — including a **drafted portion of Laura's
-  fundraising materials** describing the potential contribution, and a
-  **recommended dollar range with a stated confidence level**,
-all "across varying outcomes."
+### Purpose and relationship to prior deliverables — handout p. 1
 
-Citations and supporting evidence are required here (unlike the IPS).
+- Trading Notes Analysis demonstrates how selected decisions reflected the
+  strategy during trading.
+- IPS establishes the investment strategy and decision-making framework.
+- Final Report evaluates implementation and presents recommendations for Laura.
 
-**School documentation:** official letterhead confirming the team has permission
-to participate and that students and advisor belong to the school. Submitted as a
-separate file. ⚠️ Request it from the Lycée in **October**, not late November.
+Evaluators consider all three together. Draw on earlier work without repeating
+it. The Final Report must stay consistent with the submitted IPS: it cannot
+create a new strategy or revise the IPS. Actual final holdings are required;
+analyze implementation gaps honestly. Meeting minimum requirements makes a
+report eligible for evaluation, not automatically strong.
+
+### Required sections and length — handout pp. 2–4
+
+| Section | Minimum | Maximum |
+|---|---|---|
+| Title Page | 1 page | 1 page |
+| Portfolio Implementation | 2 pages | 3 pages |
+| Integrated Recommendation and Reflection | 6 pages | 8 pages |
+| **Total, excluding References** | **9 pages** | **12 pages** |
+
+**Title Page:** official team name, finalized team member names, advisor's first
+and last name, team WInS username. All must match the official roster. Do not
+assume the IPS-specific member-name abbreviation rule also applies here: the
+Final Report handout specifies finalized team member names.
+
+**Portfolio Implementation:** present the final WInS portfolio and evaluate how
+well it implemented the IPS, including construction, allocation, diversification,
+risk considerations, important holdings' roles and support for Laura's goals.
+A separate explanation of every holding is not required.
+
+Include a table of **every final holding**, including cash, with:
+
+- Ticker or identifier
+- Investment name
+- Asset type
+- Amount allocated
+- Percentage of the portfolio
+
+⚠️ Express final composition on the **original $300,000 investment basis**.
+The table must total **$300,000 and 100%**. Do not use ending market value.
+The handout does not specify the precise normalization method or commission
+accounting; resolve the accounting bridge transparently from internal
+instructions or seek a clarification recorded in this repository. Do not
+silently alter cash or costs to make the table balance.
+
+**Integrated Recommendation and Reflection:** apply the submitted strategy, as
+demonstrated through the actual final portfolio, to a supported recommendation:
+
+- Explain support for the ten-year operating commitment.
+- Recommend an appropriate operating reserve.
+- Recommend a responsible facility contribution while preserving flexibility.
+- Provide a credible **dollar range for co-sponsor communication in 2031**.
+- Explain confidence in the range and what could affect it.
+- Provide wording Laura could use with prospective co-sponsors.
+
+For long-term analysis begin with **$300,000 at the beginning of 2027**, then
+add **$150,000 at the beginning of 2028**. ⚠️ Do not incorporate WInS gains or
+losses into Laura's long-term financial projections. Identify assumptions,
+uncertainties and limitations. Explain what to monitor as 2031 and 2033 approach
+and how changing conditions affect recommendations.
+
+Conclude with **Team Reflection**: how actual research, collaboration,
+disagreements, decisions and learning influenced the recommendation. Focus on
+the overall competition experience; do not repeat Trading Notes Analysis.
+
+**Not expected:** total facility cost/full funding gap, construction budget or
+detailed business plan, personal taxes, legal/regulatory establishment analysis.
+
+### Permitted investments for modeling — handout p. 2
+
+Only WInS-available stocks, exchange-traded funds, and government/Treasury bonds.
+The handout prohibits margin, short selling, stock-secured debt, cryptocurrency,
+derivatives (including options/futures/swaps), individual TIPS, individual STRIPS,
+and other investment types outside the permitted list. The portfolio-table
+example separately includes cash. Read the recorded guide/Week 5 update for
+existing instrument constraints; do not import outside competition rules.
+
+### Formatting, references and submission — handout p. 2
+
+| Item | Requirement |
+|---|---|
+| Submission | SurveyMonkey Apply |
+| File | PDF, **no larger than 5 MB** |
+| Font | **Times New Roman, 12 point** |
+| Prose spacing | **Double-spaced** |
+| Margins | **1 inch**, all sides |
+| Page numbers | **Bottom-left** |
+| Citations | **APA** for all sources, images, media and generative AI use |
+| References | **Separate References page**, excluded from report page count |
+| Tables/graphics | May be single-spaced when needed for readability; must support the narrative |
+| External links | Do not include links evaluators are expected to open |
+
+### Evaluation — handout pp. 4–5
+
+All three deliverables are considered together under five criteria: investment
+strategy; client knowledge and objectives; portfolio analysis; articulation of
+competition experience; creativity and presentation. WInS gains/losses are
+**not evidence of strategy quality**. Strong analysis connects the strategy,
+actual decisions, assumptions, evidence and client goals; a checklist alone is
+not enough. No numerical criterion weights are supplied in this handout.
+
+### Separate school documentation — existing repository requirement
+
+Official school letterhead confirming permission to participate and that
+students and advisor belong to the school. Submit as a separate file; include
+the finalized five-student roster, including Marc. Existing dependency H4;
+completion is not yet evidenced in the repository. The new Final Report handout
+does not replace this separately recorded requirement.
 
 ---
 
 ## Pre-submission checklist (run before every upload)
-- [ ] Word counts verified by script, not by eye
+
+- [ ] Applicable word counts verified by script; Final Report section and total page bounds verified on the exported PDF
 - [ ] Font/size/spacing/margins verified on the exported PDF, not the source doc
 - [ ] Team name and member-name format identical to the roster
 - [ ] WInS username correct
 - [ ] Trading Notes match WInS text character-for-character
 - [ ] No prohibited elements (graphics/citations in the IPS)
-- [ ] ~~File size under 5 MB, file is a PDF~~ (IPS is now a form, Week 4 email)
+- [ ] **Final Report: PDF no larger than 5 MB**, separate References, bottom-left page numbers, APA citations including actual generative AI use; IPS is a form under the Week 4 update
+- [ ] Final Report final-holdings table totals $300,000 / 100% on the original-capital basis; commission treatment documented
+- [ ] Projections use the two correctly dated contributions with no WInS gains/losses
+- [ ] Separate school documentation ready
 - [ ] Submitted ≥ 24h early — deadlines are 5:00 p.m. ET = 11:00 p.m. in France,
       and **no extensions are granted**
