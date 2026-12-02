@@ -1,0 +1,1195 @@
+{
+  "base_plan": {
+    "first_spend": 299988.33686100075,
+    "add_spend": 28994.022655128196,
+    "carry": 11.663138999254443,
+    "cash": 358,
+    "gift_start": 120659.64048387106,
+    "first_quantities": {
+      "Treasury 4.750% Feb2037": 41,
+      "Treasury 4.500% May2038": 44,
+      "Treasury 4.375% Nov2039": 44,
+      "Treasury 4.250% Nov2040": 51,
+      "Treasury 3.125% Nov2041": 44,
+      "Treasury 4.500% Feb2036": 40,
+      "Treasury 5.375% Feb2031": 54
+    },
+    "additions": {
+      "Treasury 5.375% Feb2031": 28
+    },
+    "solver_within_requested_tolerance": false,
+    "solver_relative_cost_gap": 0.0005733933911821219
+  },
+  "base_reserve_and_payment_schedule": {
+    "required_topup": 0.0,
+    "minimum_surplus": 1000.5,
+    "weakest_year": 2042,
+    "receipts_between_bills": [
+      167498.75,
+      11195.0,
+      11195.0,
+      11195.0,
+      50295.0,
+      49421.25,
+      50457.5,
+      49467.5,
+      54542.5,
+      45375.0
+    ],
+    "cash_after_bills": [
+      117856.75,
+      79051.75,
+      40246.75,
+      1441.75,
+      1736.75,
+      1158.0,
+      1615.5,
+      1083.0,
+      5625.5,
+      1000.5
+    ],
+    "reserve_before_first_bill": {
+      "2%": {
+        "cash": 167856.75,
+        "treasury_bonds": 298408.8108639878,
+        "treasury_funds": 0
+      },
+      "4%": {
+        "cash": 167856.75,
+        "treasury_bonds": 268159.45734668185,
+        "treasury_funds": 0
+      },
+      "6%": {
+        "cash": 167856.75,
+        "treasury_bonds": 241739.23331605515,
+        "treasury_funds": 0
+      }
+    }
+  },
+  "completion_comparisons": {
+    "holdings_template_with_no_fund_distributions_credited": {
+      "first_spend": 214568.86867382575,
+      "carry": 85431.13132617425,
+      "additions": {
+        "Treasury 4.750% Feb2037": 12,
+        "Treasury 4.500% May2038": 14,
+        "Treasury 4.375% Nov2039": 13,
+        "Treasury 4.250% Nov2040": 15,
+        "Treasury 3.125% Nov2041": 15,
+        "Treasury 4.500% Feb2036": 11,
+        "Treasury 5.375% Feb2031": 73
+      },
+      "add_spend": 149851.18738499892,
+      "cash": 914,
+      "gift_start": 84665.94394117533,
+      "solver_optimal": true
+    },
+    "holdings_template_with_dated_income_proxy_and_direct_topup": {
+      "first_spend": 214568.86867382575,
+      "carry": 85431.13132617425,
+      "additions": {
+        "Treasury 4.750% Feb2037": 12,
+        "Treasury 4.500% May2038": 14,
+        "Treasury 4.375% Nov2039": 13,
+        "Treasury 4.250% Nov2040": 15,
+        "Treasury 3.125% Nov2041": 15,
+        "Treasury 4.500% Feb2036": 11,
+        "Treasury 5.375% Feb2031": 56
+      },
+      "add_spend": 132253.7450586711,
+      "cash": 870,
+      "gift_start": 102307.38626750314,
+      "solver_optimal": true
+    },
+    "holdings_template_with_dated_income_proxy_and_cash_only_topup": {
+      "first_spend": 214568.86867382575,
+      "carry": 85431.13132617425,
+      "additions": {},
+      "add_spend": 0.0,
+      "cash": 185163,
+      "gift_start": 50268.13132617425,
+      "solver_optimal": true
+    },
+    "holdings_template_without_fund_stress": {
+      "first_spend": 214568.86867382575,
+      "carry": 85431.13132617425,
+      "additions": {
+        "Treasury 4.750% Feb2037": 12,
+        "Treasury 4.500% May2038": 14,
+        "Treasury 4.375% Nov2039": 13,
+        "Treasury 4.250% Nov2040": 15,
+        "Treasury 3.125% Nov2041": 15,
+        "Treasury 4.500% Feb2036": 40,
+        "Treasury 5.375% Feb2031": 6
+      },
+      "add_spend": 109033.6055433188,
+      "cash": 371,
+      "gift_start": 126026.52578285545,
+      "solver_optimal": true
+    }
+  },
+  "fund_template_post_gift_no_clawback": {
+    "after_first_january_boundary": {
+      "additional_cash_needed_from_remaining_assets": 0.0,
+      "gap_after_retained_assets_if_base_gift_already_paid_p05_p50_p95": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fraction_of_simulated_retained_balances_insufficient_given_this_shock": 0.0
+    },
+    "after_second_january_boundary": {
+      "additional_cash_needed_from_remaining_assets": 28402.297673599795,
+      "gap_after_retained_assets_if_base_gift_already_paid_p05_p50_p95": [
+        0.0,
+        0.0,
+        3832.4262790195894
+      ],
+      "fraction_of_simulated_retained_balances_insufficient_given_this_shock": 0.23254
+    },
+    "lower_payout_after_second_january_boundary": {
+      "additional_cash_needed_from_remaining_assets": 36785.45624879986,
+      "gap_after_retained_assets_if_base_gift_already_paid_p05_p50_p95": [
+        0.0,
+        5124.391200318409,
+        12215.584854219658
+      ],
+      "fraction_of_simulated_retained_balances_insufficient_given_this_shock": 0.85093
+    },
+    "all_future_fund_receipts_lost": {
+      "additional_cash_needed_from_remaining_assets": 62726.18197440007,
+      "gap_after_retained_assets_if_base_gift_already_paid_p05_p50_p95": [
+        22627.03124675659,
+        31065.116925918614,
+        38156.31057981986
+      ],
+      "fraction_of_simulated_retained_balances_insufficient_given_this_shock": 1.0
+    }
+  },
+  "policy_and_counterfactual_forecasts": {
+    "submitted_base": {
+      "gift_2031": [
+        112457.64724711607,
+        137308.3369915053,
+        164231.78913205024
+      ],
+      "floor_2031": [
+        84258.89219990172,
+        102878.27149088532,
+        123050.66800718865
+      ],
+      "max_gift_2033": [
+        86753.78461321854,
+        106323.08857067209,
+        128055.76727447241
+      ],
+      "retained_if_max": [
+        27609.038214483913,
+        34016.803236668355,
+        40852.02596235744
+      ],
+      "chance_floor_below_2028_capital_times_75pct": 0.13803
+    },
+    "zero_yield_cash": {
+      "gift_2031": [
+        120659.64048387106,
+        120659.64048387106,
+        120659.64048387106
+      ],
+      "floor_2031": [
+        90494.7303629033,
+        90494.7303629033,
+        90494.7303629033
+      ],
+      "max_gift_2033": [
+        90494.7303629033,
+        90494.7303629033,
+        90494.7303629033
+      ],
+      "retained_if_max": [
+        30164.910120967765,
+        30164.910120967765,
+        30164.910120967765
+      ],
+      "chance_floor_below_2028_capital_times_75pct": 0.0
+    },
+    "short_treasuries_only": {
+      "gift_2031": [
+        127614.71827385397,
+        133031.09196867072,
+        138610.16795405574
+      ],
+      "floor_2031": [
+        95615.32766668509,
+        99673.54565752653,
+        103853.66833957627
+      ],
+      "max_gift_2033": [
+        97601.023908531,
+        101925.53288802691,
+        106363.74534477385
+      ],
+      "retained_if_max": [
+        31903.438773234637,
+        33257.61583708429,
+        34652.217248717076
+      ],
+      "chance_floor_below_2028_capital_times_75pct": 4e-05
+    },
+    "60pct_equity_counterfactual": {
+      "gift_2031": [
+        102565.7874967919,
+        139075.36155096273,
+        180843.8209180223
+      ],
+      "floor_2031": [
+        76847.41628197134,
+        104202.21464205884,
+        135497.23282282823
+      ],
+      "max_gift_2033": [
+        79669.5290795207,
+        108474.3818331164,
+        142296.05103315637
+      ],
+      "retained_if_max": [
+        24627.43316464811,
+        34071.785225085536,
+        44685.0188333774
+      ],
+      "chance_floor_below_2028_capital_times_75pct": 0.20767
+    },
+    "early_known_20k_repair": {
+      "gift_2031": [
+        92457.64724711607,
+        117308.33699150528,
+        144231.78913205024
+      ],
+      "floor_2031": [
+        69273.89219990172,
+        87893.27149088532,
+        108065.66800718865
+      ],
+      "max_gift_2033": [
+        71370.8985694871,
+        90852.63223552812,
+        112354.21754928077
+      ],
+      "retained_if_max": [
+        22740.889304759265,
+        29055.67389460279,
+        35869.03491242776
+      ],
+      "chance_floor_below_2028_capital_times_75pct": 0.58989
+    },
+    "adverse_returns": {
+      "gift_2031": [
+        104151.38033459592,
+        127631.07179748721,
+        153698.26443132103
+      ],
+      "floor_2031": [
+        78035.42171569598,
+        95627.58054426729,
+        115158.42462516727
+      ],
+      "max_gift_2033": [
+        79440.60525853654,
+        97596.86803206481,
+        118108.38604151488
+      ],
+      "retained_if_max": [
+        24986.49603784034,
+        31248.383173367336,
+        37950.94883111474
+      ],
+      "chance_floor_below_2028_capital_times_75pct": 0.31913
+    },
+    "favorable_returns": {
+      "gift_2031": [
+        118657.64187146495,
+        144588.7721600158,
+        172253.7543053029
+      ],
+      "floor_2031": [
+        88904.23817219512,
+        108333.13754089182,
+        129061.12541324818
+      ],
+      "max_gift_2033": [
+        92409.14170170452,
+        113138.66909314238,
+        135885.61913141582
+      ],
+      "retained_if_max": [
+        29407.99771165085,
+        35973.97680844815,
+        42949.40729555731
+      ],
+      "chance_floor_below_2028_capital_times_75pct": 0.06578
+    },
+    "institutional_ultrashort": {
+      "gift_2031": [
+        114185.43684203218,
+        139520.28808552207,
+        167048.9522696491
+      ],
+      "floor_2031": [
+        85553.43855389261,
+        104535.5758480774,
+        125161.42748803459
+      ],
+      "max_gift_2033": [
+        88332.51084072968,
+        108388.57699001832,
+        130695.64989284695
+      ],
+      "retained_if_max": [
+        28121.566497039083,
+        34617.24650708092,
+        41579.72945366161
+      ],
+      "chance_floor_below_2028_capital_times_75pct": 0.11317
+    },
+    "institutional_one_to_three_year": {
+      "gift_2031": [
+        114636.14009493461,
+        140693.15601306094,
+        169175.3573429998
+      ],
+      "floor_2031": [
+        85891.12796612977,
+        105414.34714278592,
+        126754.63648924262
+      ],
+      "max_gift_2033": [
+        88836.60372373216,
+        109503.55538594433,
+        132724.0077582126
+      ],
+      "retained_if_max": [
+        28242.753945544697,
+        34921.28052079991,
+        42126.20766063857
+      ],
+      "chance_floor_below_2028_capital_times_75pct": 0.10552
+    },
+    "inflation_and_positive_correlation": {
+      "gift_2031": [
+        110244.27180376118,
+        139515.15342557407,
+        174887.36548676173
+      ],
+      "floor_2031": [
+        82600.52064896806,
+        104531.72870411137,
+        131034.35859095622
+      ],
+      "max_gift_2033": [
+        85302.55762270614,
+        108666.77411856472,
+        137372.24650964362
+      ],
+      "retained_if_max": [
+        26944.456872885527,
+        34471.963686151175,
+        43419.20083130846
+      ],
+      "chance_floor_below_2028_capital_times_75pct": 0.15436
+    },
+    "zero_arithmetic_equity_premium": {
+      "gift_2031": [
+        108819.44786316458,
+        132631.05420557308,
+        158544.6499393704
+      ],
+      "floor_2031": [
+        81532.97131147607,
+        99373.81736352562,
+        118789.57896707328
+      ],
+      "max_gift_2033": [
+        83453.74585504306,
+        102029.99086249413,
+        122686.51759267412
+      ],
+      "retained_if_max": [
+        26518.048746324683,
+        32726.20918403064,
+        39350.77085473607
+      ],
+      "chance_floor_below_2028_capital_times_75pct": 0.20775
+    }
+  },
+  "conditional_2031_quote_wealth": 137308.3369915053,
+  "conditional_2031_quote_tests": {
+    "base": {
+      "quote_lower": 102878.27149088534,
+      "quote_upper": 112000.0,
+      "floor_preserved": 1.0,
+      "chance_maximum_reaches_upper": 0.04866,
+      "maximum_2033_gift_p05_p50_p95": [
+        102878.27149088534,
+        106010.25041704217,
+        111950.46911024972
+      ],
+      "might_undershoot": 0.0,
+      "might_exceed": 0.04866,
+      "retained_if_max": [
+        31786.501967772005,
+        34327.08424787632,
+        34327.08424787632
+      ],
+      "retained_if_base": [
+        31786.501967772005,
+        37459.06317403316,
+        43399.2818672407
+      ],
+      "operating_gap_probability": 0.0,
+      "whole_interval_coverage": 0.95134
+    },
+    "adverse_returns": {
+      "quote_lower": 102878.27149088534,
+      "quote_upper": 112000.0,
+      "floor_preserved": 1.0,
+      "chance_maximum_reaches_upper": 0.01771,
+      "maximum_2033_gift_p05_p50_p95": [
+        102878.27149088534,
+        104225.72015669798,
+        110117.24167032656
+      ],
+      "might_undershoot": 0.0,
+      "might_exceed": 0.01771,
+      "retained_if_max": [
+        30180.137647871776,
+        34327.08424787632,
+        34327.08424787632
+      ],
+      "retained_if_base": [
+        30180.137647871776,
+        35674.53291368896,
+        41566.05442731755
+      ],
+      "operating_gap_probability": 0.0,
+      "whole_interval_coverage": 0.98229
+    },
+    "favorable_returns": {
+      "quote_lower": 102878.27149088534,
+      "quote_upper": 112000.0,
+      "floor_preserved": 1.0,
+      "chance_maximum_reaches_upper": 0.09601,
+      "maximum_2033_gift_p05_p50_p95": [
+        102878.27149088534,
+        107323.78132799192,
+        113325.1024935326
+      ],
+      "might_undershoot": 0.0,
+      "might_exceed": 0.09601,
+      "retained_if_max": [
+        32947.72863572894,
+        34327.08424787632,
+        34327.08424787632
+      ],
+      "retained_if_base": [
+        32947.72863572894,
+        38772.594084982906,
+        44773.915250523576
+      ],
+      "operating_gap_probability": 0.0,
+      "whole_interval_coverage": 0.90399
+    },
+    "inflation_and_positive_correlation": {
+      "quote_lower": 102878.27149088534,
+      "quote_upper": 112000.0,
+      "floor_preserved": 1.0,
+      "chance_maximum_reaches_upper": 0.11093,
+      "maximum_2033_gift_p05_p50_p95": [
+        102878.27149088534,
+        106400.45594471571,
+        114165.67762802678
+      ],
+      "might_undershoot": 0.0,
+      "might_exceed": 0.11093,
+      "retained_if_max": [
+        31217.981753278873,
+        34327.08424787632,
+        34327.08424787632
+      ],
+      "retained_if_base": [
+        31217.981753278873,
+        37849.26870170668,
+        45614.49038501778
+      ],
+      "operating_gap_probability": 0.0,
+      "whole_interval_coverage": 0.88907
+    },
+    "institutional_ultrashort": {
+      "quote_lower": 102878.27149088534,
+      "quote_upper": 112000.0,
+      "floor_preserved": 1.0,
+      "chance_maximum_reaches_upper": 0.0629,
+      "maximum_2033_gift_p05_p50_p95": [
+        102878.27149088534,
+        106414.06532650703,
+        112447.62782308807
+      ],
+      "might_undershoot": 0.0,
+      "might_exceed": 0.0629,
+      "retained_if_max": [
+        32105.257634165126,
+        34327.08424787632,
+        34327.08424787632
+      ],
+      "retained_if_base": [
+        32105.257634165126,
+        37862.87808349803,
+        43896.44058007906
+      ],
+      "operating_gap_probability": 0.0,
+      "whole_interval_coverage": 0.9371
+    }
+  },
+  "pre_gift_known_operating_repair_sweep": {
+    "0": {
+      "quote_lower": 102878.27149088534,
+      "quote_upper": 112000.0,
+      "floor_preserved": 1.0,
+      "chance_maximum_reaches_upper": 0.04866,
+      "maximum_2033_gift_p05_p50_p95": [
+        102878.27149088534,
+        106010.25041704217,
+        111950.46911024972
+      ],
+      "might_undershoot": 0.0,
+      "might_exceed": 0.04866,
+      "retained_if_max": [
+        31786.501967772005,
+        34327.08424787632,
+        34327.08424787632
+      ],
+      "retained_if_base": [
+        31786.501967772005,
+        37459.06317403316,
+        43399.2818672407
+      ],
+      "operating_gap_probability": 0.0,
+      "whole_interval_coverage": 0.95134
+    },
+    "10000": {
+      "quote_lower": 102878.27149088534,
+      "quote_upper": 112000.0,
+      "floor_preserved": 1.0,
+      "chance_maximum_reaches_upper": 1e-05,
+      "maximum_2033_gift_p05_p50_p95": [
+        102878.27149088534,
+        102878.27149088534,
+        102878.27149088534
+      ],
+      "might_undershoot": 0.0,
+      "might_exceed": 1e-05,
+      "retained_if_max": [
+        21786.501967772005,
+        27459.063174033163,
+        33399.2818672407
+      ],
+      "retained_if_base": [
+        21786.501967772005,
+        27459.063174033163,
+        33399.2818672407
+      ],
+      "operating_gap_probability": 0.0
+    },
+    "18000": {
+      "quote_lower": 102878.27149088534,
+      "quote_upper": 112000.0,
+      "floor_preserved": 1.0,
+      "chance_maximum_reaches_upper": 0.0,
+      "maximum_2033_gift_p05_p50_p95": [
+        102878.27149088534,
+        102878.27149088534,
+        102878.27149088534
+      ],
+      "might_undershoot": 0.0,
+      "might_exceed": 0.0,
+      "retained_if_max": [
+        13786.501967772007,
+        19459.063174033163,
+        25399.2818672407
+      ],
+      "retained_if_base": [
+        13786.501967772007,
+        19459.063174033163,
+        25399.2818672407
+      ],
+      "operating_gap_probability": 0.0
+    },
+    "20000": {
+      "quote_lower": 102878.27149088534,
+      "quote_upper": 112000.0,
+      "floor_preserved": 1.0,
+      "chance_maximum_reaches_upper": 0.0,
+      "maximum_2033_gift_p05_p50_p95": [
+        102878.27149088534,
+        102878.27149088534,
+        102878.27149088534
+      ],
+      "might_undershoot": 0.0,
+      "might_exceed": 0.0,
+      "retained_if_max": [
+        11786.501967772007,
+        17459.063174033163,
+        23399.2818672407
+      ],
+      "retained_if_base": [
+        11786.501967772007,
+        17459.063174033163,
+        23399.2818672407
+      ],
+      "operating_gap_probability": 0.0
+    },
+    "22000": {
+      "quote_lower": 102878.27149088534,
+      "quote_upper": 112000.0,
+      "floor_preserved": 1.0,
+      "chance_maximum_reaches_upper": 0.0,
+      "maximum_2033_gift_p05_p50_p95": [
+        102878.27149088534,
+        102878.27149088534,
+        102878.27149088534
+      ],
+      "might_undershoot": 0.0,
+      "might_exceed": 0.0,
+      "retained_if_max": [
+        9786.501967772007,
+        15459.063174033163,
+        21399.2818672407
+      ],
+      "retained_if_base": [
+        9786.501967772007,
+        15459.063174033163,
+        21399.2818672407
+      ],
+      "operating_gap_probability": 0.0
+    },
+    "24000": {
+      "quote_lower": 102878.27149088534,
+      "quote_upper": 112000.0,
+      "floor_preserved": 0.99998,
+      "chance_maximum_reaches_upper": 0.0,
+      "maximum_2033_gift_p05_p50_p95": [
+        102878.27149088534,
+        102878.27149088534,
+        102878.27149088534
+      ],
+      "might_undershoot": 2e-05,
+      "might_exceed": 0.0,
+      "retained_if_max": [
+        7786.5019677720065,
+        13459.063174033163,
+        19399.2818672407
+      ],
+      "retained_if_base": [
+        7786.5019677720065,
+        13459.063174033163,
+        19399.2818672407
+      ],
+      "operating_gap_probability": 0.0
+    },
+    "26000": {
+      "quote_lower": 102878.27149088534,
+      "quote_upper": 112000.0,
+      "floor_preserved": 0.99971,
+      "chance_maximum_reaches_upper": 0.0,
+      "maximum_2033_gift_p05_p50_p95": [
+        102878.27149088534,
+        102878.27149088534,
+        102878.27149088534
+      ],
+      "might_undershoot": 0.00029,
+      "might_exceed": 0.0,
+      "retained_if_max": [
+        5786.5019677720065,
+        11459.063174033163,
+        17399.2818672407
+      ],
+      "retained_if_base": [
+        5786.5019677720065,
+        11459.063174033163,
+        17399.2818672407
+      ],
+      "operating_gap_probability": 0.0
+    },
+    "28000": {
+      "quote_lower": 102878.27149088534,
+      "quote_upper": 112000.0,
+      "floor_preserved": 0.99704,
+      "chance_maximum_reaches_upper": 0.0,
+      "maximum_2033_gift_p05_p50_p95": [
+        102878.27149088534,
+        102878.27149088534,
+        102878.27149088534
+      ],
+      "might_undershoot": 0.00296,
+      "might_exceed": 0.0,
+      "retained_if_max": [
+        3786.5019677720065,
+        9459.063174033163,
+        15399.281867240701
+      ],
+      "retained_if_base": [
+        3786.5019677720065,
+        9459.063174033163,
+        15399.281867240701
+      ],
+      "operating_gap_probability": 0.0
+    },
+    "30000": {
+      "quote_lower": 102878.27149088534,
+      "quote_upper": 112000.0,
+      "floor_preserved": 0.98453,
+      "chance_maximum_reaches_upper": 0.0,
+      "maximum_2033_gift_p05_p50_p95": [
+        102878.27149088534,
+        102878.27149088534,
+        102878.27149088534
+      ],
+      "might_undershoot": 0.01547,
+      "might_exceed": 0.0,
+      "retained_if_max": [
+        1786.5019677720065,
+        7459.063174033163,
+        13399.281867240701
+      ],
+      "retained_if_base": [
+        1786.5019677720065,
+        7459.063174033163,
+        13399.281867240701
+      ],
+      "operating_gap_probability": 0.0
+    },
+    "35000": {
+      "quote_lower": 102878.27149088534,
+      "quote_upper": 112000.0,
+      "floor_preserved": 0.76993,
+      "chance_maximum_reaches_upper": 0.0,
+      "maximum_2033_gift_p05_p50_p95": [
+        99664.77345865735,
+        102878.27149088534,
+        102878.27149088534
+      ],
+      "might_undershoot": 0.23007,
+      "might_exceed": 0.0,
+      "retained_if_max": [
+        0.0,
+        2459.063174033163,
+        8399.281867240701
+      ],
+      "retained_if_base": [
+        0.0,
+        2459.063174033163,
+        8399.281867240701
+      ],
+      "operating_gap_probability": 0.0
+    },
+    "40000": {
+      "quote_lower": 102878.27149088534,
+      "quote_upper": 112000.0,
+      "floor_preserved": 0.22848,
+      "chance_maximum_reaches_upper": 0.0,
+      "maximum_2033_gift_p05_p50_p95": [
+        94664.77345865735,
+        100337.3346649185,
+        102878.27149088534
+      ],
+      "might_undershoot": 0.77152,
+      "might_exceed": 0.0,
+      "retained_if_max": [
+        0.0,
+        0.0,
+        3399.281867240701
+      ],
+      "retained_if_base": [
+        0.0,
+        0.0,
+        3399.281867240701
+      ],
+      "operating_gap_probability": 0.0
+    },
+    "50000": {
+      "quote_lower": 102878.27149088534,
+      "quote_upper": 112000.0,
+      "floor_preserved": 0.00084,
+      "chance_maximum_reaches_upper": 0.0,
+      "maximum_2033_gift_p05_p50_p95": [
+        84664.77345865735,
+        90337.3346649185,
+        96277.55335812604
+      ],
+      "might_undershoot": 0.99916,
+      "might_exceed": 0.0,
+      "retained_if_max": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "retained_if_base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "operating_gap_probability": 0.0
+    }
+  },
+  "current_planning_ranges_under_yield_scenarios": {
+    "base": {
+      "operating_plan": {
+        "first_spend": 299988.33686100075,
+        "add_spend": 28994.022655128196,
+        "carry": 11.663138999254443,
+        "cash": 358,
+        "gift_start": 120659.64048387106,
+        "first_quantities": {
+          "Treasury 4.750% Feb2037": 41,
+          "Treasury 4.500% May2038": 44,
+          "Treasury 4.375% Nov2039": 44,
+          "Treasury 4.250% Nov2040": 51,
+          "Treasury 3.125% Nov2041": 44,
+          "Treasury 4.500% Feb2036": 40,
+          "Treasury 5.375% Feb2031": 54
+        },
+        "additions": {
+          "Treasury 5.375% Feb2031": 28
+        },
+        "solver_within_requested_tolerance": false,
+        "solver_relative_cost_gap": 0.0005733933911821219
+      },
+      "planning_range": [
+        84000.0,
+        129000.0
+      ],
+      "range_coverage": 0.9086,
+      "illustrative_2031_quote": [
+        102878.27149088534,
+        112000.0
+      ],
+      "fixed_base_quote_coverage_if_used_today": 0.17919
+    },
+    "2028_yields_150bp_lower": {
+      "operating_plan": {
+        "first_spend": 299988.33686100075,
+        "add_spend": 30241.448982407695,
+        "carry": 11.663138999254443,
+        "cash": 358,
+        "gift_start": 119412.21415659157,
+        "first_quantities": {
+          "Treasury 4.750% Feb2037": 41,
+          "Treasury 4.500% May2038": 44,
+          "Treasury 4.375% Nov2039": 44,
+          "Treasury 4.250% Nov2040": 51,
+          "Treasury 3.125% Nov2041": 44,
+          "Treasury 4.500% Feb2036": 40,
+          "Treasury 5.375% Feb2031": 54
+        },
+        "additions": {
+          "Treasury 5.375% Feb2031": 28
+        },
+        "solver_within_requested_tolerance": true,
+        "solver_relative_cost_gap": 0.0
+      },
+      "planning_range": [
+        83000.0,
+        127000.0
+      ],
+      "range_coverage": 0.90547,
+      "illustrative_2031_quote": [
+        101814.67587723942,
+        111000.0
+      ],
+      "fixed_base_quote_coverage_if_used_today": 0.17249
+    },
+    "2028_yields_150bp_higher": {
+      "operating_plan": {
+        "first_spend": 299988.33686100075,
+        "add_spend": 27809.606006334154,
+        "carry": 11.663138999254443,
+        "cash": 358,
+        "gift_start": 121844.0571326651,
+        "first_quantities": {
+          "Treasury 4.750% Feb2037": 41,
+          "Treasury 4.500% May2038": 44,
+          "Treasury 4.375% Nov2039": 44,
+          "Treasury 4.250% Nov2040": 51,
+          "Treasury 3.125% Nov2041": 44,
+          "Treasury 4.500% Feb2036": 40,
+          "Treasury 5.375% Feb2031": 54
+        },
+        "additions": {
+          "Treasury 5.375% Feb2031": 28
+        },
+        "solver_within_requested_tolerance": true,
+        "solver_relative_cost_gap": 0.0
+      },
+      "planning_range": [
+        85000.0,
+        130000.0
+      ],
+      "range_coverage": 0.90539,
+      "illustrative_2031_quote": [
+        103888.14303587182,
+        114000.0
+      ],
+      "fixed_base_quote_coverage_if_used_today": 0.18262
+    },
+    "both_years_yields_150bp_lower": {
+      "operating_plan": {
+        "first_spend": 299231.9251415003,
+        "add_spend": 71761.80581315857,
+        "carry": 768.0748584996909,
+        "cash": 679,
+        "gift_start": 78327.26904534112,
+        "first_quantities": {
+          "Treasury 4.750% Feb2037": 41,
+          "Treasury 4.500% May2038": 44,
+          "Treasury 4.375% Nov2039": 44,
+          "Treasury 4.250% Nov2040": 22,
+          "Treasury 4.500% Feb2036": 40,
+          "Treasury 5.375% Feb2031": 83
+        },
+        "additions": {
+          "Treasury 4.250% Nov2040": 25,
+          "Treasury 3.125% Nov2041": 48
+        },
+        "solver_within_requested_tolerance": true,
+        "solver_relative_cost_gap": 0.0
+      },
+      "planning_range": [
+        54000.0,
+        84000.0
+      ],
+      "range_coverage": 0.91843,
+      "illustrative_2031_quote": [
+        66784.33664870221,
+        73000.0
+      ],
+      "fixed_base_quote_coverage_if_used_today": 9e-05
+    }
+  },
+  "quote_sensitivity_to_observed_2031_wealth": [
+    {
+      "gift_wealth": 112457.64724711607,
+      "quote_lower": 84258.8921999017,
+      "quote_upper": 92000.0,
+      "floor_preserved": 1.0,
+      "chance_maximum_reaches_upper": 0.04142,
+      "maximum_2033_gift_p05_p50_p95": [
+        84258.8921999017,
+        86824.031280167,
+        91689.16207271884
+      ],
+      "might_undershoot": 0.0,
+      "might_exceed": 0.04142,
+      "retained_if_max": [
+        26033.635712393876,
+        28114.411811779017,
+        28114.411811779017
+      ],
+      "retained_if_base": [
+        26033.635712393876,
+        30679.550892044314,
+        35544.68168459616
+      ],
+      "operating_gap_probability": 0.0,
+      "whole_interval_coverage": 0.95858
+    },
+    {
+      "gift_wealth": 137308.3369915053,
+      "quote_lower": 102878.27149088534,
+      "quote_upper": 112000.0,
+      "floor_preserved": 1.0,
+      "chance_maximum_reaches_upper": 0.04866,
+      "maximum_2033_gift_p05_p50_p95": [
+        102878.27149088534,
+        106010.25041704217,
+        111950.46911024972
+      ],
+      "might_undershoot": 0.0,
+      "might_exceed": 0.04866,
+      "retained_if_max": [
+        31786.501967772005,
+        34327.08424787632,
+        34327.08424787632
+      ],
+      "retained_if_base": [
+        31786.501967772005,
+        37459.06317403316,
+        43399.2818672407
+      ],
+      "operating_gap_probability": 0.0,
+      "whole_interval_coverage": 0.95134
+    },
+    {
+      "gift_wealth": 164231.78913205024,
+      "quote_lower": 123050.66800718864,
+      "quote_upper": 134000.0,
+      "floor_preserved": 1.0,
+      "chance_maximum_reaches_upper": 0.04794,
+      "maximum_2033_gift_p05_p50_p95": [
+        123050.66800718864,
+        126796.76612356477,
+        133901.74434408953
+      ],
+      "might_undershoot": 0.0,
+      "might_exceed": 0.04794,
+      "retained_if_max": [
+        38019.20701100323,
+        41057.94728301256,
+        41057.94728301256
+      ],
+      "retained_if_base": [
+        38019.20701100323,
+        44804.04539938868,
+        51909.02361991347
+      ],
+      "operating_gap_probability": 0.0,
+      "whole_interval_coverage": 0.95206
+    }
+  ],
+  "hypothetical_2033_interest_forgone_on_cash_backing": 6997.1355208017085,
+  "stresses": {
+    "steady": {
+      "gift_2031": 137724.67869100178,
+      "base": 103190.21550923308,
+      "ceiling": 106389.65756150702,
+      "retained_if_max": 34431.169672750446,
+      "retained_if_base": 37630.61172502438,
+      "repair": 0.0,
+      "operating_gap": 0.0
+    },
+    "2030_drawdown": {
+      "gift_2031": 110495.44422200715,
+      "base": 82788.71158333885,
+      "ceiling": 85355.59918974774,
+      "retained_if_max": 27623.861055501788,
+      "retained_if_base": 30190.748661910668,
+      "repair": 0.0,
+      "operating_gap": 0.0
+    },
+    "2030_equity_and_short_bonds_both_down": {
+      "gift_2031": 118835.21941685867,
+      "base": 89037.28814808135,
+      "ceiling": 91797.91465240253,
+      "retained_if_max": 29708.804854214668,
+      "retained_if_base": 32469.43135853584,
+      "repair": 0.0,
+      "operating_gap": 0.0
+    },
+    "2008_style_2030_loss": {
+      "gift_2031": 110448.0890316263,
+      "base": 82753.23070694601,
+      "ceiling": 85319.01821866643,
+      "retained_if_max": 27612.022257906574,
+      "retained_if_base": 30177.809769626994,
+      "repair": 0.0,
+      "operating_gap": 0.0
+    },
+    "2032_drawdown": {
+      "gift_2031": 137724.67869100178,
+      "base": 103190.21550923308,
+      "ceiling": 103190.21550923308,
+      "retained_if_max": 30190.74866191068,
+      "retained_if_base": 30190.74866191068,
+      "repair": 0.0,
+      "operating_gap": 0.0
+    },
+    "2032_drawdown_and_25k_pre_gift_repair": {
+      "gift_2031": 137724.67869100178,
+      "base": 103190.21550923308,
+      "ceiling": 103190.21550923308,
+      "retained_if_max": 5190.7486619106785,
+      "retained_if_base": 5190.7486619106785,
+      "repair": 25000.0,
+      "operating_gap": 0.0
+    },
+    "2032_drawdown_and_50k_pre_gift_repair": {
+      "gift_2031": 137724.67869100178,
+      "base": 83380.96417114376,
+      "ceiling": 83380.96417114376,
+      "retained_if_max": 0.0,
+      "retained_if_base": 0.0,
+      "repair": 50000.0,
+      "operating_gap": 0.0
+    }
+  },
+  "historical_five_year_replays": {
+    "2012\u20132016": {
+      "gift_2031": 141850.1680558789,
+      "2031_floor": 106281.23841586726,
+      "2033_max_gift": 107021.13385369399,
+      "2033_retained_at_max_gift": 35462.54201396972
+    },
+    "2013\u20132017": {
+      "gift_2031": 131973.57613147175,
+      "2031_floor": 98881.2019165052,
+      "2033_max_gift": 103332.62284578908,
+      "2033_retained_at_max_gift": 32993.39403286794
+    },
+    "2014\u20132018": {
+      "gift_2031": 124937.85103122583,
+      "2031_floor": 93609.68488514595,
+      "2033_max_gift": 95798.1155366631,
+      "2033_retained_at_max_gift": 31234.462757806457
+    },
+    "2015\u20132019": {
+      "gift_2031": 135350.96991586173,
+      "2031_floor": 101411.7142094594,
+      "2033_max_gift": 104359.81812353042,
+      "2033_retained_at_max_gift": 33837.74247896543
+    },
+    "2016\u20132020": {
+      "gift_2031": 133087.20527015245,
+      "2031_floor": 99715.58854866173,
+      "2033_max_gift": 106063.82312672716,
+      "2033_retained_at_max_gift": 33271.80131753811
+    },
+    "2017\u20132021": {
+      "gift_2031": 144136.10961631633,
+      "2031_floor": 107993.98013002501,
+      "2033_max_gift": 113154.55117081341,
+      "2033_retained_at_max_gift": 36034.02740407908
+    },
+    "2018\u20132022": {
+      "gift_2031": 139640.1031460618,
+      "2031_floor": 104625.3472821868,
+      "2033_max_gift": 104836.26717696007,
+      "2033_retained_at_max_gift": 34910.02578651545
+    },
+    "2019\u20132023": {
+      "gift_2031": 153989.1995813949,
+      "2031_floor": 115376.40778636013,
+      "2033_max_gift": 117296.23780283195,
+      "2033_retained_at_max_gift": 38497.299895348726
+    },
+    "2020\u20132024": {
+      "gift_2031": 129225.08324355389,
+      "2031_floor": 96821.89362023276,
+      "2033_max_gift": 104305.65799866481,
+      "2033_retained_at_max_gift": 32306.270810888473
+    },
+    "2021\u20132025": {
+      "gift_2031": 135764.7145797201,
+      "2031_floor": 101721.71239885529,
+      "2033_max_gift": 109355.50306512168,
+      "2033_retained_at_max_gift": 33941.17864493003
+    }
+  },
+  "purchasing_power_example": {
+    "nt_per_usd_at_observed_2026_spot": 32.991,
+    "taiwan_annual_inflation_assumed": 0.0233,
+    "usd_translation_at_spot_of_lower_quote_nt": 3394057.054755798,
+    "local_buying_power_after_2yrs_pct_of_reference": 0.8594815555687915,
+    "local_buying_power_after_6yrs_pct_of_reference": 0.7838350232358338,
+    "fx_change_assumed_usd_buys_pct_fewer_nt": 0.1
+  },
+  "seed": 20261202,
+  "paths": 100000
+}

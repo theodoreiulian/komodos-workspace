@@ -11,6 +11,7 @@
 | `knowledge-base/05-glossary.md` | Every term, plus the plain-English sentence we would say to Laura |
 | `market-context/macro-snapshot-2026-09.md` | Rates, equities, AI capex, Taiwan — the world we are investing into |
 | `market-context/us-treasury-par-yield-curve-2026.csv` | Raw daily par yield curve, 2026 (treasury.gov) |
+| [Final Report research](final-report-2026-12-02/research-plan.md) | December inventory, holdings reconciliation, sources, integrated dollar model, and research reviews. |
 
 ## How to use this
 - Thesis work → `differentiation-angles.md`, then the open questions in `../99-admin/decision-log.md`.

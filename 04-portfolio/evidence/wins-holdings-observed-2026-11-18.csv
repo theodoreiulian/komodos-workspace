@@ -1,0 +1,9 @@
+observed_date,identifier,asset_type,quantity,price_paid_ui,last_price_ui,day_change_ui,profit_loss_ui,profit_loss_percent_ui,market_value_usd,source_capture
+2026-11-18,IBTO,Treasury ETF,744.00,23.21,23.51,0.00,223.20,1.29%,17491.44,.context/wins-audit-2026-11-18/open-positions.txt
+2026-11-18,IBTP,Treasury ETF,735.00,24.33,24.71,0.00,275.63,1.54%,18158.18,.context/wins-audit-2026-11-18/open-positions.txt
+2026-11-18,IBTQ,Treasury ETF,1583.00,23.95,24.33,0.00,593.63,1.57%,38506.48,.context/wins-audit-2026-11-18/open-positions.txt
+2026-11-18,B-T-3.125-15112041,US Treasury bond,33.0000,766.01,789.94,0.00,789.40,3.12%,26067.86,.context/wins-audit-2026-11-18/open-positions.txt
+2026-11-18,B-T-4.250-15112040,US Treasury bond,32.0000,894.58,919.65,0.00,802.53,2.80%,29428.94,.context/wins-audit-2026-11-18/open-positions.txt
+2026-11-18,B-T-4.375-15112039,US Treasury bond,31.0000,916.21,941.55,0.00,785.34,2.77%,29187.91,.context/wins-audit-2026-11-18/open-positions.txt
+2026-11-18,B-T-4.500-15052038,US Treasury bond,30.0000,945.82,971.27,0.00,763.42,2.69%,29138.11,.context/wins-audit-2026-11-18/open-positions.txt
+2026-11-18,B-T-4.750-15022037,US Treasury bond,29.0000,974.26,999.11,0.00,720.64,2.55%,28974.15,.context/wins-audit-2026-11-18/open-positions.txt

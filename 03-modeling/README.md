@@ -25,6 +25,9 @@ required. Current framework: `../02-strategy/strategy-2026-11-04.md`.
 | `output/ips_word_counts_2026_11_04.json` | Saved IPS field counts, excluding section headings; rerun after text edits |
 | `src/operating_audit_2026_11_04.py` | Cash-feasible staged Treasury/cash operating example, payment dates, price sensitivity and conservative recorded-holdings diagnostic; numpy + scipy; dated assumptions, not orders |
 | `output/operating_audit_2026_11_04_run.txt` | Full staged budgets, every annual payment balance, cash events and dated cash-earmark sensitivities |
+| `src/wins_reconcile_2026_11_18.py` | Reconciles actual WInS holdings and transaction history from the archived CSVs. The resulting simulator cash and income are separate from the case model. |
+| `src/final_report_model_2026_12_02.py` | Models how the holdings inform the staged operating reserve and Gift Portfolio. Saves payment schedules, sponsor ranges, market stresses, and historical replays. Needs NumPy and SciPy. |
+| `output/final_report_model_2026_12_02.json` | Reproducible dollar results. [Sources and assumptions](../01-research/final-report-2026-12-02/model-method.md). |
 
 ## `laura_core_model.py`
 

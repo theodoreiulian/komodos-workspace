@@ -212,6 +212,22 @@ archive rather than silently rewriting its historical text.
 
 ---
 
+## 2026-12-02 — Complete Laura's reserve with direct Treasury payments
+
+**Tier:** 3, client implementation of the adopted policy  
+**Status:** Decided for the Final Report research. Drafting awaits the Team Leader's green light.  
+**Question:** How can Laura cover her fixed January payments, keep room for growth, and communicate a credible 2031 range using her two contributions?  
+**Options considered:** Extend the simulator's mix with cash or direct bonds, sell the funds before the gift, or use direct bonds and cash in the client plan while evaluating all actual simulator holdings.  
+**Decision:** Match the payment dates with the five individual Treasury maturities held in WInS and two earlier eligible bonds, in February 2031 and February 2036. Deploy the first contribution up to the price and fee of one remaining bond unit and finish with the second contribution. Test every dated $50,000 bill with $1,000 cash left after payment. Release that cushion once the last bill is paid. For the report's holdings table use original outlays including settlement amounts and commissions plus unspent original cash. Keep the submitted 40/60 Gift target, 75% net 2031 cash allocation and discretionary gains rule.  
+**Reasoning:** The tested direct schedule leaves about $120,660 for growth after 2028 and values the 2033 reserve at about $436,016 under a 4% valuation assumption, with $167,857 cash. The mixed schedule credits estimated fund payments and leaves about $126,027 when payments arrive as assumed and $102,307 when modeled fund cash is 20% lower and final receipts are 60 days late. The direct schedule avoids relying on the dates or amounts of fund settlements. The prospective February 2036 purchase uses competitive yields from a single dated curve. The October simulator quote made the issue unattractive at the time.  
+**Strongest objection and answer:** The first proposal undercounted fund income, overstated the benefit of early fund sales and let shocks revealed after the gift draw on the money already given. The revised approach credits an issuer-informed fund cash proxy in the comparison and tests later disruption against retained assets alone. The rates used for the main plan are scenarios, and the same dated payment test is applied under lower yields with an actual first-stage purchase. The feasible schedule is within about 0.06% of the solver's cost bound for this candidate set.  
+**Sponsor decision:** Illustrate $102,878–$112,000 in 2031 at a post-repair Gift balance of $137,308. The central example covers the entire feasible gift interval in 95.1% of model paths with no later operating repair. The upper endpoint can be reached in about 4.9%, so it is favorable-market capacity. The current planning range is $84,000–$129,000 at the base purchase assumptions and $54,000–$84,000 if purchase yields are 1.5 points lower in both years. State both ranges with their assumptions. The late-repair sweep measures the cash floor separately.  
+**Evidence:** `01-research/final-report-2026-12-02/`, the December integrated model and saved output, WInS history plus 2 December position and symbol rechecks. Independent Antigravity red-team, rules, judge and beginner-reader reviews are archived.  
+**Revisit when:** Prices or available maturities differ, any payment date fails the cash test, assets or cash balances change before the 2031 quote or 2033 gift, or the case assumptions change. If an updated price makes the February 2036 bond expensive, reprice and compare the earlier-maturity-plus-cash alternative. Delay discretionary giving if actual reserve coverage cannot be repaired.  
+**Brief:** `06-team/briefings/2026-12-02-final-report-research.md`.
+
+---
+
 ## Open questions
 
 Owned by Claude. Priority order and dates live in `99-admin/state.md`.
