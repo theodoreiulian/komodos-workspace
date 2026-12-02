@@ -1,9 +1,9 @@
 # Final Report — working plan and evidence audit
 
 **Started:** 18 November 2026. **Owner:** Codex.
-**Status:** requirements ingested; working structure reviewed by `judge-panel`;
-actual holdings and absence of later trades verified in WInS on 18 November.
-This is a planning document, not a completed report or a new investment policy.
+**Status:** [report](draft.md) drafted and exported on 2 December. The PDF and
+Word copies in `output/` include the official roster names and the updated
+reflection on Mr Vachon's bond lessons. The November plan follows.
 
 **2 December research update.** The active [research plan](../../01-research/final-report-2026-12-02/research-plan.md) records the current work. The [repo audit](../../01-research/final-report-2026-12-02/repo-audit.md) and [integrated model](../../03-modeling/output/final_report_model_2026_12_02.json) connect the frozen holdings to the two client contributions, operating reserve, facility gift and retained assets. Use the actual eight frozen positions in Section 2, and use the case's separate dated deposits and fresh scenario prices in Section 3. The Team Leader confirmed receipt of Mr Vachon's school letter on 2 December. The Team Leader will give the green light before the report draft begins. The November target dates below record the earlier plan.
 

@@ -3,9 +3,24 @@
 Read this at the start of every session and update it at the end. It is the
 handoff between sessions.
 
-**Last updated:** 2026-12-02 (Final Report research and strategy recommendation ready)
+**Last updated:** 2026-12-02 (Final Report cover and team reflection updated)
 
-## 2 Dec: research complete and drafting approval pending
+## 2 Dec: Final Report draft complete
+
+- The Team Leader authorised drafting. The draft is in
+  `05-deliverables/03-final-report/draft.md`, with an editable Word file in
+  `output/docx/` and the checked PDF in `output/pdf/`.
+- The PDF has 11 report pages and two References pages. Checked the required
+  typography, margins, page numbers and section lengths, reconciled the
+  holdings table to the original $300,000, and checked all ten annual cash
+  balances against the model.
+- The cover uses all five official roster names and Mr Christian Vachon's
+  name as supplied by the Team Leader. The reflection connects the team's
+  bond-pricing lessons from Mr Vachon with documented choices and trades.
+- Next, the Team Leader can review the revised PDF, submit it with the school
+  letter as a separate file, and record the confirmation.
+
+## 2 Dec: research completed before drafting
 
 - The Team Leader has the school letter from Mr Vachon. H4 is complete for
   collection. The Final Report and the separate school file are due Friday
@@ -24,9 +39,7 @@ handoff between sessions.
   and 75% rules. Record the eight simulator positions and the 0% stock
   gap on original capital. VT and SGOV appeared in the post-window research
   catalog and are prospective examples.
-- Next: draft on the Team Leader's green light, verify first-hand examples and
-  exact roster fields for the reflection/title page, then review and export
-  the report. School letter is in hand, with separate submission pending.
+- School letter is in hand, with separate submission pending.
 
 ## 2 Dec: remaining submission deadlines
 
@@ -34,15 +47,8 @@ handoff between sessions.
   4 December 2026 at 5 p.m. ET / 23:00 in France**, per
   `00-competition/week-5-email-2026-10.md`. The internal submission target in
   the 18 November working plan is Thursday 3 December.
-- The `copenhagen/final-report-clarification` worktree contains the requirements
-  handout, the working plan and the final holdings check. The report folder in
-  that worktree contains the plan. No completed report or submission receipt
-  was found in the worktrees checked. The Team Leader has since confirmed
-  receipt of the school letter.
-- Next for report work: bring the 18 November handout, working plan and holdings
-  check into the active worktree, finish the analysis and draft using the
-  submitted strategy, then review and package the report for the Team Leader.
-- Waiting on the humans for first-hand team reflections.
+- The Team Leader has confirmed receipt of the school letter. The checked
+  report draft is available in this worktree. Submission remains pending.
 
 ## 4 Nov: archival IPS PDF generated
 - `output/pdf/Komodos_Investment_Policy_Statement.pdf`: three pages, official
